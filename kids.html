@@ -1134,7 +1134,7 @@ cta.addEventListener("click", ()=>{
     <p class="r-sub">${T("결과 안내")}</p>
     <div class="cards">${top5.map(card).join("")}</div>
     <div id="more" class="cards hidden" style="margin-top:14px">${next5.map((x,i)=>card(x,i+5)).join("")}</div>
-    ${next5.length?'<button type="button" class="more-btn" id="showMore">${T("더 보기 버튼")}</button>':""}
+    ${next5.length?'<button type="button" class="more-btn" id="showMore">'+T("더 보기 버튼")+'</button>':""}
     ${reportCta()}`;
   results.classList.remove("hidden");
   shown = true; refresh();
